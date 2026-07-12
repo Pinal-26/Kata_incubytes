@@ -1,0 +1,9 @@
+{
+  "name": "kata-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "cd frontend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev"
+  }
+}
